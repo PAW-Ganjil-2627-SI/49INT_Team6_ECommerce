@@ -87,30 +87,30 @@
     <div class="dashboard-container">
         <div class="welcome-box">
             <h1>Welcome back, {{ Auth::user()->name }}!</h1>
-            <p>Select a module below to manage products, customers, vouchers, or shipments.</p>
+            <p>Select a section below to manage products, customers, vouchers, or shipments.</p>
         </div>
 
         <div class="module-grid">
             <a href="{{ route('catalog.index') }}" class="module-card">
-                <div class="module-tag">Storefront Module (Arman)</div>
+                <div class="module-tag">(Arman)</div>
                 <h2>Product Catalog & Brands</h2>
                 <p>Browse featured footwear, specifications, and partner brands.</p>
             </a>
 
             <a href="{{ route('customers.index') }}" class="module-card">
-                <div class="module-tag">Customer Module (Shaby)</div>
+                <div class="module-tag">(Shaby)</div>
                 <h2>Customers & Shipping Directory</h2>
                 <p>Register customers, manage directory records, and view shipping addresses.</p>
             </a>
 
             <a href="{{ route('vouchers.index') }}" class="module-card">
-                <div class="module-tag">Promotion Module (Radit)</div>
+                <div class="module-tag">(Radit)</div>
                 <h2>Voucher Management</h2>
                 <p>Create, update, and manage discount vouchers and promo codes.</p>
             </a>
 
             <a href="{{ route('shipments.index') }}" class="module-card">
-                <div class="module-tag">Logistics Module (Intan)</div>
+                <div class="module-tag">(Intan)</div>
                 <h2>Shipment Tracking</h2>
                 <p>Log new deliveries, update courier services, and monitor package weights.</p>
             </a>
