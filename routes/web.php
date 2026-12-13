@@ -18,6 +18,7 @@ Route::middleware('auth')->group(function () {
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
     Route::resource('vouchers', VoucherController::class);
+
     Route::get('/customers', [CustomerController::class, 'index'])->name('customers.index');
     Route::post('/customers', [CustomerController::class, 'store'])->name('customers.store');
     Route::get('/customer-directory', [CustomerController::class, 'directory'])->name('customers.directory');
@@ -26,6 +27,7 @@ Route::middleware('auth')->group(function () {
     Route::put('/customers/{id}', [CustomerController::class, 'update'])->name('customers.update');
     Route::delete('/customers/{id}', [CustomerController::class, 'destroy'])->name('customers.destroy');
     Route::post('/customers-reset', [CustomerController::class, 'resetAll'])->name('customers.reset');
+    
     Route::resource('shipments', ShipmentController::class)->except(['show']);
 
     Route::view('/catalog', 'arman_catalog.index')->name('catalog.index');
